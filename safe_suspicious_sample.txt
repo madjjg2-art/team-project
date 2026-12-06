@@ -1,0 +1,7 @@
+String table for a safe static-analysis exercise.
+VirtualAlloc
+CreateRemoteThread
+InternetOpenA
+WriteFile
+RegSetValueExA
+No executable code or network/file-system actions are included.
