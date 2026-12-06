@@ -1,0 +1,10 @@
+def a(b,c):
+    return b+c
+def d(b,c):
+    if c==0:
+        raise ValueError('x')
+    return b/c
+def e(b,c):
+    if c%2==0:
+        return True
+    return False
